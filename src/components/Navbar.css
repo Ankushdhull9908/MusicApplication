@@ -1,0 +1,167 @@
+.navbar{
+    height: 9vh;
+    background-color: red;
+    width: 100vw;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: row;
+    color: #837e7e;
+    font-weight: 600;
+    font-weight: bolder;
+}
+.navbar .logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.navbar .logo img{
+    height: 35px;
+    width: 35px;
+}
+.loginsingup{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+
+.loginsingup p{
+    cursor: pointer;
+}
+
+#loginbtn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 72%;
+    width: 120px;
+    border-radius: 30px;
+    background-color:#F0F0F0;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.navbar .searchbar{
+    display: flex;
+
+    position: relative;
+    height: 74%;
+    width: 30%;
+}
+
+.navbar  ul{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.navbar ul li{
+    list-style:none;
+}
+
+.searchbar img{
+    top: 12px;
+    position: absolute;
+    left: 8px;
+    height: 25px;
+    width: 25px;
+    
+
+}
+
+.searchbar input{
+    height: 100%;
+    padding-left: 40px;
+    width: 100%;
+    background-color: #1F1F1F;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+    transition: background-color 0.3s ease-in;
+    color: white;
+    
+}
+
+.searchbar input:hover{
+    background-color: #404040;
+    
+}
+.navbar .homelogo{
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    background-color:  #1F1F1F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.navbar .homelogo:hover{
+    transform: scale(1.1);
+    background-color: #404040;
+}
+
+.homelogo img{
+    height: 30px;
+    width: 30px;
+}
+
+.navbar .loginsingup{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: row;
+    gap: 20px;
+    width: 24%;
+}
+
+@media (max-width:480px) 
+{
+    .xyz
+    {
+        display: none;
+    }
+
+    .navbar .logo img{
+    height: 20px;
+    width: 20px;
+}
+
+.navbar .homelogo{
+    height: 20px;
+    width: 20px;
+    
+}
+
+.navbar .searchbar{
+    display: flex;
+
+    position: relative;
+    height: 55%;
+    width: 40%;
+}
+.searchbar img{
+    top: 10px;
+    position: absolute;
+    left: 4px;
+    height: 20px;
+    width: 20px;
+    
+
+}
+
+
+
+}

@@ -1,0 +1,250 @@
+.songdescription{
+    height: 100%;
+    width: 75%;
+    background-color: #121212;
+    border-radius: 10px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.songdescription .largeimageandsongdesc{
+    padding: 10px 20px;
+    height: 300px;
+    width: 100%;
+    background:linear-gradient(#C10739,#6B0111);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+
+}
+
+
+
+.songdescription .largeimageandsongdesc .largeimg{
+    height: 280px;
+    width: 270px;
+}
+
+.songdescription .largeimageandsongdesc .largeimg img{
+    height: 100%;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.songdescription .largeimageandsongdesc .songdesc{
+
+    height: 100%;
+    width: 80%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-wrap: wrap;
+    flex-direction: column;
+
+}
+
+.songdescription .largeimageandsongdesc .songdesc h1{
+         font-size: 50px;
+         
+}
+
+.songdescription .playbtnandotheroption .bigplaybtn:hover{
+    transform: scale(1.1);
+    background-color: #3BE276;
+}
+
+.songdescription .playbtnandotheroption{
+    min-height: 70px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-left: 10px 10px;
+    
+    background:linear-gradient(#470710,#240E11);
+    height: 120px;
+    width: 100%;
+}
+
+.songdescription .playbtnandotheroption .bigplaybtn{
+    height: 60px;
+    cursor: pointer;
+    background-color: #39DE74;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    margin: 20px 20px;
+}
+
+.songdescription .playbtnandotheroption .bigplaybtn img{
+    margin-left: 4px;
+    height: 20px;
+    width: 20px;
+}
+
+.songdescription .mapsinglesong{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+    width: 100%;
+  
+}
+
+.songdescription .singersongrecommendation{
+    height: 40vh;
+    width: 100%;
+   
+}
+
+.songdescription::-webkit-scrollbar{
+    display: none;
+}
+.songdescription .mapsinglesngbox{
+    height: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    
+}
+
+.songdescription .mapsinglesngbox .titlehashandtime{
+    height: 40%;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 0.1px solid #232323;
+
+}
+
+#addtoplaylistbtn{
+    margin-top: 12px;
+    color: white;
+}
+.hashbox{
+    height: 100%;
+    width: 5%;
+
+}
+
+.timerbox{
+    height: 100%;
+    width: 10%;
+
+}
+
+.titlebox{
+    height: 100%;
+    width: 85%;
+   
+    display: flex;
+    justify-content: flex-start;
+    align-items:flex-start;
+}
+
+
+.songdescription .mapsinglesong .mapsinglesngbox .songmapdetails{
+    height: 50%;
+    width: 95%;
+    display: flex;
+    justify-content: flex-start;
+    border-radius: 5px;
+    
+    
+    
+}
+
+.songdescription .mapsinglesong .mapsinglesngbox .songmapdetails:hover{
+    background-color: #232323;
+}
+
+
+@media (max-width:480px) {
+   
+
+.songdescription .largeimageandsongdesc{
+    padding: 10px 20px;
+    height: 200px;
+   
+
+}
+
+
+
+.songdescription .largeimageandsongdesc .largeimg{
+    height: 180px;
+    width: 170px;
+}
+
+
+.songdescription .largeimageandsongdesc .songdesc h1{
+         font-size: 18px;
+         
+}
+
+
+.songdescription .playbtnandotheroption{
+    
+    height: 70px;
+    
+}
+
+.songdescription .playbtnandotheroption .bigplaybtn{
+    height: 40px;
+    
+    width: 40px;
+    
+}
+
+.songdescription .playbtnandotheroption .bigplaybtn img{
+   
+    height: 15px;
+    width: 15px;
+}
+
+
+
+.songdescription .mapsinglesngbox .titlehashandtime{
+    height: 40%;
+    width: 95%;
+  
+
+}
+
+#addtoplaylistbtn{
+    margin-top: 12px;
+    color: white;
+}
+.hashbox{
+    height: 100%;
+    width: 14%;
+
+}
+
+
+.titlebox{
+    height: 100%;
+    width: 85%;
+
+}
+
+
+.songdescription .mapsinglesong .mapsinglesngbox .songmapdetails{
+    height: 50%;
+    width: 95%;
+    display: flex;
+    justify-content: flex-start;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+
+
+}
+

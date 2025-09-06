@@ -1,0 +1,29 @@
+.searchpage{
+
+    gap: 20px;
+    height: 100%;
+    width: 75%;
+    background-color: #121212;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    overflow-y: auto;
+    
+    overflow-x: hidden;
+}
+
+.searchpage .musiccard{
+    margin: 5px;
+}
+
+
+.searchpage::-webkit-scrollbar {
+    display: none;
+}
+
+.searchpage:hover::-webkit-scrollbar {
+    display: block;
+    height: 30px;
+    width: 10px;
+    background-color: #1f1f1f1f;
+}

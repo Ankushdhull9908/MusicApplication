@@ -1,0 +1,272 @@
+
+.progressbar{
+  height: 12vh;
+  width: 98%;
+ padding: 0px 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.volume-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.volume-control input[type="range"] {
+  width: 100px;
+  cursor: pointer;
+}
+
+.progressbar .leftmusicimg{
+  overflow: hidden;
+  height: 90%;
+  padding: 0px 10px;
+  width: auto;
+
+  gap: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+.progressbar .additionalmusicsetting{
+  height: 90%;
+  width: 20%;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.progressbar .additionalmusicsetting img{
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.progressbar .additionalmusicsetting img:hover{
+  transform: scale(1.1);
+}
+
+
+.progressbar .singerandsong{
+  height: 90%;
+  width: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  
+}
+
+
+.progressbar .leftmusicimg img{
+  height: 60px;
+  width: 60px;
+  border: 10px;
+}
+
+#playbtn{
+  margin-left: 2px;
+}
+
+.progressbar .progress{
+  overflow: hidden;
+  height: 100%;
+  width: 38%;
+}
+
+.progressbar .progress .contrologos{
+  padding: 2px 0px;
+  height: 45%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 30px;
+}
+.progressbar .progress .contrologos .contrologo{
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+
+#forward img{
+  height: 30px;
+  width: 30px;
+}
+
+#play{
+  background-color: white;
+}
+
+
+.progressbar .progress .timeprogressduration{
+  height: 50%;
+  width: 100%;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.progress .timeprogressduration .progressline{
+    position: relative;
+    
+  height: 4px;
+  width: 90%;
+  background-color: #3e3d3d;
+  border-radius: 5px;
+}
+
+
+.progressbar .progress .contrologos .contrologo img{
+    height: 20px;
+    width: 20px;
+    cursor: pointer;
+}
+
+.progressbar .progress .contrologos .contrologo img:hover{
+  transform: scale(1.07);
+}
+
+.progress .timeprogressduration .progressline .progresscomplete{
+    position: absolute;
+    height: 100%;
+    transition: width 0.1s linear;
+    background-color: white;
+    border-radius: 10px;
+}
+.progress-bar {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 4px;
+  outline: none;
+  cursor: pointer;
+  position: relative;
+}
+
+/* Hide thumb by default */
+.progress-bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  background: white;
+  margin-top: -4px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+   margin-top: 1px;
+}
+
+/* Show thumb on hover */
+.progress-bar:hover::-webkit-slider-thumb {
+  opacity: 1;
+}
+
+/* Firefox support */
+.progress-bar::-moz-range-thumb {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  background: white;
+  border: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.progress-bar:hover::-moz-range-thumb {
+  opacity: 1;
+}
+
+
+@media (max-width:480px) {
+  .progressbar{
+    
+  width: 90%;
+
+  justify-content: flex-start;
+  
+  gap: 10px;
+  }
+
+  .progress p{
+    font-size: 10px;
+  }
+  .additionalmusicsetting{
+    display: none;
+  }
+
+  .progressbar .singerandsong p{
+    flex-wrap: wrap;
+  
+  width: auto;
+  
+  background-color: red;
+}
+
+.progressbar .singerandsong{
+  position: relative;
+  top: 20px;
+}
+.progressbar .leftmusicimg{
+  font-size: 8px;
+  flex-wrap: wrap;
+  display: flex;
+  flex-direction: column;
+}
+
+.progressbar .leftmusicimg img{
+
+  height: 50px;
+  width: 50px;
+
+}
+
+.progressbar .progress{
+  overflow: hidden;
+  height: 80%;
+  width: 70%;
+}
+.progressbar .progress .contrologos .contrologo{
+  height: 25px;
+  width: 25px;
+  
+}
+
+.progressbar .progress .contrologos .contrologo img{
+    height: 15px;
+    width: 15px;
+    
+
+}
+
+#forward img{
+  height: 22px;
+  width: 20px;
+}
+
+.progressbar .progress .contrologos{
+  
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 20px;
+}
+
+}
+
+

@@ -1,0 +1,23 @@
+.home{
+    height: 100%;
+    
+    min-width: 45%;
+    width: 100%;
+    background-color: #121212;
+    border-radius: 10px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    transition: width 0.3s ease;
+    
+}
+
+.home::-webkit-scrollbar {
+    display: none;
+}
+
+.home:hover::-webkit-scrollbar {
+    display: block;
+    height: 30px;
+    width: 10px;
+    background-color: #1f1f1f1f;
+}

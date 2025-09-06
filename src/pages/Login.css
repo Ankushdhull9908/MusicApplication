@@ -1,0 +1,105 @@
+.signup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #121212; /* Spotify black */
+  min-height: 50%;
+  height: 100%;;
+  color: #fff;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.formbox {
+    height: 57vh;
+  background-color: #181818;
+  padding: 40px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.formbox .heading img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.formbox .heading h1 {
+  font-size: 24px;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.loginwith input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background-color: #121212;
+  color: #fff;
+  font-size: 14px;
+}
+
+.loginwith input::placeholder {
+  color: #aaa;
+}
+
+.loginwith input:focus {
+  outline: none;
+  border-color: #1DB954; /* Spotify Green */
+}
+
+.loginwith button {
+  width: 100%;
+  padding: 14px;
+  background-color: #1DB954;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.loginwith button:hover {
+  background-color: #1ed760;
+}
+
+.nav-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.nav-text a {
+  color: #1DB954;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.nav-text a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width:480px) {
+    .formbox {
+        height: 57vh;
+    width: 63vw;
+    
+  background-color: #181818;
+  padding: 40px;
+  border-radius: 10px;
+  
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+    
+}
+
+
+

@@ -1,0 +1,16 @@
+.allplaylistsongmap{
+    height: auto;
+    width: 100%;
+     gap:10px;
+    padding-top: 10px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+
+#singleplaylistsongs:hover{
+    background-color: #2A2A2A;
+}
+

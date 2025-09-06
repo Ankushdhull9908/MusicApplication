@@ -1,0 +1,115 @@
+.playlist{
+    height: 100%;
+    width: 22vw;
+    border-radius: 10px;
+    background-color: #121212;
+    overflow-y: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+
+.playlist .heading{
+    display: flex;
+    height: 15%;
+    width: 92%;
+    justify-content: space-between;
+    align-items: center;
+  
+}
+#addbtn:hover{
+    height: 22px;
+    width: 22px;
+}
+
+
+
+.playlist .heading img{
+    height: 20px;
+    width: 20px;
+}
+
+.playlist .playlistsection{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    height: 40%;
+    width: 100%;
+    overflow-y: auto;
+    gap: 20px;
+
+    
+}
+.playlistsection .singleplaylistbox{
+    position: relative;
+    height: 80px;
+    width: 90%;
+    background-color: #1F1F1F;
+    border-radius: 5px;
+    padding-left: 10px;
+    display: flex;
+    gap: 20px;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+}
+
+.playlist .playlistsection .createplaylist{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 10px 0px 0px 15px;
+    height: 150px;
+    width: 95%;
+    margin: 10px 0px;
+    border-radius: 15px;
+    flex-shrink: 0;
+    background-color: #1F1F1F;
+    gap: 20px;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.playlist .playlistsection::-webkit-scrollbar{
+    display: none;
+}
+
+.playlistsection .createplaylist button{
+    height: 35px;
+    width: 120px;
+    border-radius: 30px;
+    border: none;
+    background-color:#F0F0F0;
+    font-weight: 600;
+}
+
+.playlist .playlistfooter{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    padding: 10px;
+    height: 40%;
+    width: 100%;
+  
+    box-sizing: border-box;
+}
+
+.playlist .playlistfooter .playlistfooterlinks{
+    display: flex;
+    justify-content: flex-start;
+    align-items: left;
+    height: 50%;
+    width: 100%;
+}
+
+@media (max-width:480px) {
+    .playlist{
+        width: 90%;
+    }
+}
